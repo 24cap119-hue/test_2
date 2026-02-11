@@ -1,0 +1,11 @@
+Order_ID,Chemical,Quantity,Hazard_Level,Max_Allowed,Approval_Needed,Status,Notes
+DRAFT-001,salt,100,low,5000,Standard,✓ OK,Standard approval
+DRAFT-002,salt,10000,low,5000,Standard,⚠️ FLAGGED,Exceeds limit - needs review
+DRAFT-003,peroxide,300,high,500,Manager,✓ OK,Manager approval required
+DRAFT-004,peroxide,600,high,500,Manager,⚠️ FLAGGED,Exceeds limit + Manager approval
+DRAFT-005,acid,50,critical,100,Executive,✓ OK,Executive approval required
+DRAFT-006,acid,150,critical,100,Executive,⚠️ FLAGGED,Exceeds limit + Executive approval
+DRAFT-007,unknown,10,N/A,N/A,N/A,❌ REJECTED,Chemical not in database
+DRAFT-008,salt,500,low,5000,Standard,✓ OK,Standard approval
+DRAFT-009,peroxide,250,high,500,Manager,✓ OK,Manager approval required
+DRAFT-010,acid,25,critical,100,Executive,✓ OK,Executive approval required
